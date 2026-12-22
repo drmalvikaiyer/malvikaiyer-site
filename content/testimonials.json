@@ -1,5 +1,41 @@
 {
  "eyebrow": "What people say",
  "heading": "Testimonials",
- "items": []
+ "items": [
+  {
+   "quote": "Bringing Dr. Malvika to speak at our global leadership offsite was one of the best decisions we made. Her talk created a visible shift in mindset across our senior leaders. Weeks later, teams were still referencing her message when facing challenges. She delivers real business impact through human connection.",
+   "author": "",
+   "role": ""
+  },
+  {
+   "quote": "Dr. Malvika Iyer's interaction with our students was nothing short of life-changing. She connected with young people on a deeply personal level and showed them that their limitations are not their destiny. Many students told us it was the most meaningful session they had ever attended.",
+   "author": "",
+   "role": ""
+  },
+  {
+   "quote": "Malvika doesn't just speak about hope, she embodies it. Her ability to turn one of the darkest moments of her life into a message of light and possibility gave our audience something rare: genuine, lasting hope. People left the hall believing that anything is possible.",
+   "author": "",
+   "role": ""
+  },
+  {
+   "quote": "Dr. Iyer's session on inclusion and universal design was transformative for our teams. She didn't speak from theory, she spoke from lived experience. She challenged us to think differently about accessibility and gave us practical ways to make our organization truly inclusive.",
+   "author": "",
+   "role": ""
+  },
+  {
+   "quote": "Malvika's session stayed with people long after the event ended. Several attendees reached out weeks later to say her story helped them handle personal difficulties they had been struggling with in silence. The depth of connection she creates with large audiences is rare and deeply felt.",
+   "author": "",
+   "role": ""
+  },
+  {
+   "quote": "After Dr. Malvika Iyer spoke at our annual leadership retreat, something shifted in how our managers approached challenges. People started talking openly about setbacks instead of hiding them. Her presence created a space where vulnerability became a strength rather than a weakness, and that change is still visible in our teams months later.",
+   "author": "",
+   "role": ""
+  },
+  {
+   "quote": "Malvika is a master storyteller. She took the audience through a journey of pain, courage, and triumph that left many in tears, and then lifted them with hope. Her ability to make people feel before they think is what makes her an exceptional speaker.",
+   "author": "",
+   "role": ""
+  }
+ ]
 }
